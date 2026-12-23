@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заявки — автосервис</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <strong>Автосервис «Быстрый гараж»</strong>
+    <nav>
+      <a href="index.html">Услуги</a>
+      <a href="order.html">Записаться</a>
+      <a href="admin.html">Заявки</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Панель администратора</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>№</th>
+          <th>Услуга</th>
+          <th>Клиент</th>
+          <th>Телефон</th>
+          <th>Дата</th>
+          <th>Статус</th>
+          <th>Комментарий</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </main>
+
+  <footer>Москва, ул. Яблочкова, 8А · +7 999 123-45-67</footer>
+  <script src="demo-data.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

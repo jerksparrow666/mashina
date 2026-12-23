@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запись в автосервис</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <strong>Автосервис «Быстрый гараж»</strong>
+    <nav>
+      <a href="index.html">Услуги</a>
+      <a href="order.html">Записаться</a>
+      <a href="admin.html">Заявки</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Запись на обслуживание</h1>
+
+    <form id="orderForm" class="card">
+      <label>Услуга
+        <select id="service" name="serviceId"></select>
+      </label>
+
+      <label>Имя
+        <input name="clientName" type="text" placeholder="Иван Иванов">
+      </label>
+
+      <label>Телефон
+        <input name="clientPhone" type="tel" placeholder="+79991234567">
+      </label>
+
+      <label>Дата и время
+        <input name="orderDate" type="datetime-local">
+      </label>
+
+      <label>Комментарий
+        <textarea name="comment" placeholder="Что нужно проверить?"></textarea>
+      </label>
+
+      <button class="btn" type="submit">Отправить заявку</button>
+      <div id="msg" class="msg" hidden></div>
+    </form>
+  </main>
+
+  <footer>Москва, ул. Яблочкова, 8А · +7 999 123-45-67</footer>
+  <script src="demo-data.js"></script>
+  <script src="order.js"></script>
+</body>
+</html>
